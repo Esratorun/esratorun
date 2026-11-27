@@ -1,7 +1,7 @@
 ### Merhaba, Ben Esra! 👋
 **Geleceğin Yapay Zeka Mühendisi | .NET Geliştirici**
 
-Antalya'da yaşayan bir Bilgisayar Mühendisliği öğrencisiyim. Kariyerimi **Yapay Zeka (AI)** üzerine kurmayı hedefliyorum. Özellikle **Büyük Dil Modelleri (LLM)** ve **Generative AI** dünyasına yeni bir adım attım; bu alanda kendimi geliştirmek en büyük tutkum. 🚀
+Antalya'da yaşayan bir Bilgisayar Mühendisliği öğrencisiyim. Kariyerimi **Yapay Zeka (AI)** üzerine kurmayı hedefliyorum. Özellikle **Büyük Dil Modelleri (LLM)** ve **Generative AI** dünyasına yeni bir adım attım; bu alanda kendimi geliştirmek en büyük tutkum. 
 
 Aynı zamanda **ASP.NET MVC** mimarisine hakimim. Projelerimde **Model-View-Controller** yapısını kullanarak temiz kod (Clean Code) ve organize sistemler kurmaya özen gösteriyorum.
 
