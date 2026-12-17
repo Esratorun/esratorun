@@ -1,30 +1,57 @@
-### Merhaba, Ben Esra! 👋
-**Geleceğin Yapay Zeka Mühendisi | .NET Geliştirici**
+### Merhaba, ben Esra 👋
+**Bilgisayar Mühendisliği Öğrencisi | Python & .NET Geliştirici | Yapay Zeka**
 
-Antalya'da yaşayan bir Bilgisayar Mühendisliği öğrencisiyim. Kariyerimi **Yapay Zeka (AI)** üzerine kurmayı hedefliyorum. Özellikle **Büyük Dil Modelleri (LLM)** ve **Generative AI** dünyasına yeni bir adım attım; bu alanda kendimi geliştirmek en büyük tutkum. 
+Isparta Uygulamalı Bilimler Üniversitesi'nde Bilgisayar Mühendisliği okuyorum ve Antalya'da yaşıyorum. Python ve .NET ekosistemlerinde web, masaüstü ve mobil uyumlu uygulamalar geliştiriyorum. Kariyer hedefim **yapay zeka mühendisliği**; özellikle **Büyük Dil Modelleri (LLM)** ve **Üretken Yapay Zeka** üzerine kendimi geliştiriyorum.
 
-Aynı zamanda **ASP.NET MVC** mimarisine hakimim. Projelerimde **Model-View-Controller** yapısını kullanarak temiz kod (Clean Code) ve organize sistemler kurmaya özen gösteriyorum.
-
-- 🔭 **Odak Noktam:** LLM çalışma mantığı, Transformer yapıları ve Python ile AI uygulamaları.
-- 🏗️ **Mimari Bilgim:** ASP.NET Core MVC, Katmanlı Mimari (N-Tier), Entity Framework.
-- 👯 **Ana Diller:** Python (AI için), C# (Web için), SQL.
-- 📚 **Akademik:** C++ ve Java ile güçlü algoritma temeli.
+Projelerimde katmanlı mimariye, veri bütünlüğüne, test edilebilirliğe ve okunabilir koda önem veriyorum.
 
 ---
-### 🛠️ Teknik Yetkinliklerim
+### 🚀 Öne Çıkan Projeler
 
-**Yapay Zeka & Veri (Öğrenme Yolculuğum)**
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| [FitDenge](https://github.com/Esratorun/fitdenge) | Kalori, su ve egzersiz takibi, uzman aboneliği ve topluluk alanı sunan sağlıklı yaşam uygulaması. Yazılım Doğrulama ve Geçerleme final projesi (ikili ekip). | Python, FastAPI, SQLAlchemy, Gemini, pytest, GitHub Actions |
+| Akıllı Şebeke Arıza Yönetim Sistemi *(özel depo)* | Arıza bildirimi, sınıflandırma ve yönetim sistemi. | Python |
+| [Hızlı Tren Bilet Sistemi](https://github.com/Esratorun/htbs-projesi) | Etkileşimli koltuk seçimi, rol bazlı erişim ve eşzamanlı satışta koltuk kilitleme (ekip projesi). | Python, Streamlit, PostgreSQL, SQLAlchemy |
+| [Kurumsal PDKS](https://github.com/Esratorun/PDKS_Sistemi) | QR kod ile giriş-çıkış, vardiya, izin ve mesai takibi (staj projesi). | Python, Flask, PostgreSQL |
+| [PersonaAntalya](https://github.com/Esratorun/PersonaAntalya) | İlgi alanına göre kişiselleştirilen, yapay zeka destekli gezi rehberi. | Flask, Gemini, Leaflet.js, SQLite |
+| [AnatolianGate Restoran Sistemi](https://github.com/Esratorun/AnatolianGate-Restaurant-System) | Yönetim paneline sahip, modern arayüzlü restoran yönetim ve tanıtım web sitesi (ekip projesi). | C#, ASP.NET MVC |
+| [Kütüphane Otomasyonu](https://github.com/Esratorun/Kutuphane-Otomasyon-Sistemi-DotNet) | Yönetici, personel ve üye rollerine sahip, katmanlı mimarili sistem. | ASP.NET Core Web API, .NET MAUI, EF Core, SQL Server |
+
+**Optimizasyon çalışmaları**
+- [Rota Optimizasyonu](https://github.com/Esratorun/aco_proje_usak): Karınca Kolonisi Algoritması ve Google Maps verileriyle saha ekipleri için rota planlama.
+- [Genetik Algoritma](https://github.com/Esratorun/genetik_optimizasyonu): Endüstriyel boya karışımı optimizasyonu.
+
+---
+### 🛠️ Teknik Yetkinlikler
+
+**Diller**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-LLM-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Transformers-FDEE21?style=for-the-badge&logo=huggingface&logoColor=black)
-
-**Web Geliştirme & Yazılım**
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Web ve Uygulama Geliştirme**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**Veri ve Yapay Zeka**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Test ve Araçlar**
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
-📫 **İletişim:** [LinkedIn Profilim] www.linkedin.com/in/esra-torun-7b1123297 | esratorun2004@icloud.com
+### 📫 İletişim
+[LinkedIn](https://www.linkedin.com/in/esra-torun-7b1123297) · [esratorun2004@icloud.com](mailto:esratorun2004@icloud.com)
